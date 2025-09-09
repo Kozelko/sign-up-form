@@ -3,6 +3,25 @@
     src: url(fonts/Norse-Bold.otf);
 }
 
+:root {
+    --pad: 50px;
+    --input-w: 220px;
+    --input-h: 25px;
+    --btn-w: 250px;
+    --btn-h: 50px;
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --muted-border: #E5E7EB;
+    --accent: #596D48;
+    --accent-hover: #475b35;
+}
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     padding: 0;
     margin: 0;
@@ -17,7 +36,7 @@ body {
 
 .logo-section {
     flex: 0 0 40%;
-    background: url("assets/halie-west-25xggax4bSA-unsplash.jpg") no-repeat center center/cover;
+    background: url("assets/halie-west-25xggax4bSA-unsplash.jpg") center/cover;
     display: flex;
     justify-content: center;
 }
@@ -56,9 +75,9 @@ body {
 }
 
 .disclaimer {
-    padding-top: 50px;
-    padding-left: 50px;
-    padding-right: 50px;
+    padding-top: var(--pad);
+    padding-left: var(--pad);
+    padding-right: var(--pad);
 }
 
 .form-section {
@@ -72,10 +91,10 @@ body {
 
 .form {
     background-color: white;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow);
     padding: 20px 0;
-    padding-left: 50px;
-    padding-right: 50px;
+    padding-left: var(--pad);
+    padding-right: var(--pad);
     color: rgba(0, 0, 0, 0.803);
 }
 
@@ -97,9 +116,9 @@ body {
 
 input {
     border-radius: 5px;
-    border: 1.5px solid #E5E7EB;
-    width: 220px;
-    height: 25px;
+    border: 1.5px solid var(--muted-border);
+    width: var(--input-w);
+    height: var(--input-h);
 }
 
 input:invalid {
@@ -119,24 +138,24 @@ label {
 }
 
 .buttons {
-    padding-left: 50px;
-    padding-right: 50px;
+    padding-left: var(--pad);
+    padding-right: var(--pad);
 }
 
 button {
-    background-color: #596D48;
-    width: 250px;
-    height: 50px;
+    background-color: var(--accent);
+    width: var(--btn-w);
+    height: var(--btn-h);
     color: white;
     border-radius: 5px;
     font-size: 16px;
     font-weight: bold;
     border: 0;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-shadow: var(--shadow);
 }
 
 button:hover {
-    background-color: #475b35;
+    background-color: var(--accent-hover);
 }
 
 .login {
