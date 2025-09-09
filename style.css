@@ -1,0 +1,57 @@
+@font-face {
+    font-family: "Norse Bold";
+    src: url(fonts/Norse-Bold.otf);
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.content {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    height: 100vh;
+}
+
+.logo-section {
+    flex: 0 0 40%;
+    background: url("assets/halie-west-25xggax4bSA-unsplash.jpg") no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    top: 25vh;
+    height: 170px;
+    background-color: rgba(0, 0, 0, 0.468);
+}
+
+.logo img {
+    height: 150px;
+}
+
+.logo .odin {
+    font-family: "Norse Bold", sans-serif;
+    font-weight: bold;
+    font-size: calc(100px + 0.1vw);
+    padding-left: 10px;
+    color: white;
+}
+
+a {
+    color: white;
+}
+
+.logo .credit {
+    color: white;
+    position: fixed;
+    bottom: 0;
+}
