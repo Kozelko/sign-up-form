@@ -29,7 +29,7 @@
             </div>
             <div class="form">
                 <h2>Let's do this!</h2>
-                <form method="post">
+                <form method="post" id="signup-form">
                     <div class="form-row">
                         <div class="form-group">
                             <label for="first-name">FIRST NAME</label>
@@ -55,17 +55,21 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label for="pswd">PASSWORD</label>
-                            <input type="password" name="pswd" id="pswd">
+                            <input type="password" name="pswd" id="pswd" required minlength="8"
+                                pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\w\s]).{8,}"
+                                title="Must be at least 8 characters and include uppercase, lowercase, number and special character">
                         </div>
                         <div class="form-group">
                             <label for="confirm-pswd">CONFIRM PASSWORD</label>
-                            <input type="password" name="confirm-pswd" id="confirm-pswd">
+                            <input type="password" name="confirm-pswd" id="confirm-pswd" required minlength="8"
+                                title="Must match the password"
+                                oninput="this.setCustomValidity(this.value !== document.getElementById('pswd').value ? 'Passwords do not match.' : '')">
                         </div>
                     </div>
                 </form>
             </div>
             <div class="buttons">
-                <button type="submit">Create Account</button>
+                <button type="submit" form="signup-form">Create Account</button>
                 <p class="login">Already have an account? <a href="#">Log in</a></p>
             </div>
         </div>
